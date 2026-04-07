@@ -1,0 +1,11 @@
+.mce-btn .mce-ico.mce-i-howdygo_demo {
+	width: 20px;
+	height: 20px;
+}
+
+.howdygo-error {
+	color: #d63638;
+	font-style: italic;
+	padding: 1em;
+	text-align: center;
+}

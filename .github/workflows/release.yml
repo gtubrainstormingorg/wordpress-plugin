@@ -1,0 +1,30 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Composer dependencies
+        run: composer install --no-dev --optimize-autoloader
+
+      - name: Build release zip
+        run: |
+          mkdir howdygo-interactive-demos
+          cp -r howdygo-interactive-demos.php readme.txt includes/ assets/ vendor/ howdygo-interactive-demos/
+          zip -r howdygo-interactive-demos.zip howdygo-interactive-demos/
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: howdygo-interactive-demos.zip
+          generate_release_notes: true

@@ -1,0 +1,9 @@
+{
+  "name": "howdygo-interactive-demos",
+  "version": "1.0.0",
+  "description": "Embed HowdyGo interactive demos in your WordPress site",
+  "private": true,
+  "devDependencies": {
+    "@wordpress/env": "^10.0.0"
+  }
+}

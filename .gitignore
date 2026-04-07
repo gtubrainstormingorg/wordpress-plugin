@@ -1,0 +1,5 @@
+node_modules/
+.wp-env/
+.serena/
+.context/
+/vendor/

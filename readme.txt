@@ -4,7 +4,7 @@ Tags: interactive demo, embed, product tour, howdygo, demo
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -61,6 +61,9 @@ Yes! The plugin is designed to work with the Classic Editor. Use the toolbar but
 Embed data is cached for 24 hours by default. Developers can customize this with the `howdygo_cache_duration` filter.
 
 == Changelog ==
+
+= 1.1.1 =
+* Fix release build missing blocks/ directory (Gutenberg block was absent from release zips)
 
 = 1.1.0 =
 * Add native Gutenberg block ("HowdyGo Demo") with live preview in the editor

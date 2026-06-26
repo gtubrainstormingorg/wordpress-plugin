@@ -133,7 +133,11 @@ class HowdyGo_Embed_Renderer {
 			$params['mobileStrategy']   = $args['mobile_strategy'];
 		}
 
-		return HOWDYGO_API_BASE . '/api/v2/publications/embed/wix?' . http_build_query( $params );
+		$endpoint = $this->is_collection_url( $args['share_url'] )
+			? '/api/v2/collections/embed'
+			: '/api/v2/publications/embed/wix';
+
+		return HOWDYGO_API_BASE . $endpoint . '?' . http_build_query( $params );
 	}
 
 	/**
@@ -154,7 +158,11 @@ class HowdyGo_Embed_Renderer {
 	 * Validate a HowdyGo share URL.
 	 */
 	public function is_valid_share_url( string $url ): bool {
-		return (bool) preg_match( '#^https://app\.howdygo\.com/share/[a-zA-Z0-9_-]+$#', $url );
+		return (bool) preg_match( '#^https?://[^/]+/(?:c/)?share/[a-zA-Z0-9_-]+$#', $url );
+	}
+
+	public function is_collection_url( string $url ): bool {
+		return false !== strpos( $url, '/c/share/' );
 	}
 
 	/**

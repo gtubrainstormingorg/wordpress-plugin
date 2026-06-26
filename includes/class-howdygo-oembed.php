@@ -16,5 +16,10 @@ class HowdyGo_oEmbed {
 			HOWDYGO_API_BASE . '/api/v2/oembed',
 			false
 		);
+		wp_oembed_add_provider(
+			'https://app.howdygo.com/c/share/*',
+			HOWDYGO_API_BASE . '/api/v2/oembed',
+			false
+		);
 	}
 }

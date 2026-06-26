@@ -3,7 +3,7 @@
  * Plugin Name: HowdyGo Interactive Demos
  * Plugin URI: https://howdygo.com
  * Description: Embed HowdyGo interactive demos in your WordPress site. Use the block editor, the [howdygo] shortcode, the Classic Editor toolbar button, or simply paste a HowdyGo share URL.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: HowdyGo

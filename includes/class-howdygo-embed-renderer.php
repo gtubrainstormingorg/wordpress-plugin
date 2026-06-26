@@ -134,7 +134,7 @@ class HowdyGo_Embed_Renderer {
 		}
 
 		$endpoint = $this->is_collection_url( $args['share_url'] )
-			? '/api/v2/collections/embed'
+			? '/api/v2/collections/embed/wix'
 			: '/api/v2/publications/embed/wix';
 
 		return HOWDYGO_API_BASE . $endpoint . '?' . http_build_query( $params );

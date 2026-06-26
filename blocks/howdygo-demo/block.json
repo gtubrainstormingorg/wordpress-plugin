@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "howdygo/demo",
+	"version": "1.1.0",
+	"title": "HowdyGo Demo",
+	"category": "embed",
+	"description": "Embed a HowdyGo interactive demo.",
+	"attributes": {
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"launchScreen": {
+			"type": "boolean",
+			"default": false
+		},
+		"launchButtonText": {
+			"type": "string",
+			"default": "Take a tour"
+		},
+		"mobileStrategy": {
+			"type": "string",
+			"default": "newTab"
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./edit.js",
+	"render": "file:./render.php"
+}

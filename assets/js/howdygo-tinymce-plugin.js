@@ -57,7 +57,7 @@
 					return;
 				}
 
-				if (!/^https:\/\/app\.howdygo\.com\/share\/[a-zA-Z0-9_-]+$/.test(url)) {
+				if (!/^https?:\/\/[^/]+\/(c\/)?share\/[a-zA-Z0-9_-]+$/.test(url)) {
 					editor.windowManager.alert(
 						'Please enter a valid HowdyGo share URL (e.g. https://app.howdygo.com/share/abc123)'
 					);
